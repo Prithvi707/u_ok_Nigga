@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Space and Aeronautics</title>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body, html {
+      margin: 0;
+      padding: 0;
+      height: 100%;
+      font-family: 'Orbitron', sans-serif;
+      color: white;
+      overflow-x: hidden;
+    }
+
+    .video-bg {
+      position: fixed;
+      top: 0;
+      left: 0;
+      min-width: 100%;
+      min-height: 100%;
+      object-fit: cover;
+      z-index: -1;
+    }
+
+    .main-heading {
+      text-align: center;
+      font-size: 3rem;
+      padding: 30px 20px 10px;
+      text-shadow: 2px 2px 10px black;
+    }
+
+    .content {
+      padding: 40px 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 30px;
+      align-items: center;
+    }
+
+    .box {
+      background-color: rgba(0, 0, 0, 0.7);
+      padding: 45px 50px;
+      border-radius: 12px;
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      max-width: 900px;
+      width: 100%;
+    }
+
+    .box h2 {
+      margin-top: 0;
+      font-size: 2rem;
+      margin-bottom: 10px;
+    }
+
+    .box p {
+      font-size: 1.1rem;
+      line-height: 1.6;
+    }
+
+    .image-section {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+      align-items: center;
+      justify-content: center;
+      margin-top: 20px;
+    }
+
+    .image-section img {
+      max-width: 300px;
+      width: 100%;
+      border-radius: 10px;
+    }
+
+    @media (max-width: 768px) {
+      .main-heading {
+        font-size: 2.2rem;
+      }
+
+      .box {
+        padding: 30px 20px;
+      }
+
+      .image-section {
+        flex-direction: column;
+      }
+
+      .image-section img {
+        max-width: 90%;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Background Video -->
+  <video class="video-bg" autoplay muted loop playsinline>
+    <source src="background.mp4" type="video/mp4">
+    Your browser does not support the video tag.
+  </video>
+
+  <!-- Big Heading -->
+  <div class="main-heading">Space and Aeronautics</div>
+
+  <!-- Content -->
+  <div class="content">
+
+    <!-- What is Space and Aeronautics -->
+    <div class="box">
+      <h2>What is Space and Aeronautics?</h2>
+      <p>
+        Space and Aeronautics is the branch of science and engineering dedicated to the design, development, and exploration of aircraft and spacecraft. It includes everything from satellites orbiting Earth to deep space missions exploring other planets and galaxies. Aeronautics focuses on atmospheric flight (airplanes, drones), while astronautics deals with spaceflight and space exploration.
+      </p>
+    </div>
+
+    <!-- NASA Section -->
+    <div class="box">
+      <h2>NASA - National Aeronautics and Space Administration</h2>
+      <p>
+        NASA is the United States' space agency responsible for pioneering space exploration, science, and technology. Founded in 1958, NASA has achieved major milestones such as the Apollo Moon landings, the Mars Rover missions, and the James Webb Space Telescope.
+      </p>
+      <div class="image-section">
+        <img src="nasa1.jpg" alt="NASA Launch">
+        <img src="nasa2.jpg" alt="NASA Telescope">
+      </div>
+    </div>
+
+    <!-- ISRO Section -->
+    <div class="box">
+      <h2>ISRO - Indian Space Research Organisation</h2>
+      <p>
+        ISRO is India’s national space agency, founded in 1969. It is known for its cost-effective and highly successful missions, such as Chandrayaan (Moon), Mangalyaan (Mars Orbiter Mission), and the recent Aditya-L1 solar mission. ISRO has made India a major player in the global space race.
+      </p>
+      <div class="image-section">
+        <img src="isro1.jpg" alt="ISRO PSLV Rocket">
+        <img src="isro2.jpg" alt="ISRO Mission Control">
+      </div>
+    </div>
+
+    <!-- Importance of Space Exploration -->
+    <div class="box">
+      <h2>Why Space Exploration Matters</h2>
+      <p>
+        Exploring space helps us understand the universe, develop advanced technologies, and prepare for the future of humanity. Satellites help with communication, navigation, weather forecasting, and disaster management. Discoveries in space science also contribute to medical, computing, and engineering innovations on Earth.
+      </p>
+    </div>
+
+  </div>
+
+</body>
+</html>
